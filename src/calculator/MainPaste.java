@@ -58,10 +58,18 @@ public class MainPaste {
                     result = multiple(first_num, second_num);
                 }
                 else if(input.equals("/")) {
+                    if(second_num == 0){
+                        System.out.println("을 0으로는 나눌 수 없습니다.");
+                        continue;
+                    }
                     System.out.print(" / ");
                     result = divide(first_num, second_num);
                 }
+                else if (input.equals("^")) {
+                    System.out.print(" 제곱 ");
 
+                    result = multimultiple(first_num, second_num);
+                }
                 // 두번째 숫자 int double 결정
                 if(second_num == (int)second_num) System.out.print((int) second_num);
                 else System.out.print(second_num);
@@ -79,26 +87,27 @@ public class MainPaste {
     }
 
     public static double plus(double first_num, double second_num){
-        double result = first_num + second_num;
-
-        return result;
+        return first_num + second_num;
     }
 
     public static double minus(double first_num, double second_num){
-        double result = first_num - second_num;
-
-        return result;
+        return first_num - second_num;
     }
 
     public static double multiple(double first_num, double second_num){
-        double result = first_num * second_num;
-
-        return result;
+        return first_num * second_num;
     }
 
     public static double divide(double first_num, double second_num){
-        double result = first_num / second_num;
+        return first_num / second_num;
+    }
 
-        return result;
+    public static double multimultiple(double first_num, double second_num){
+        double multi = first_num;
+        for (int i = 0; i < second_num - 1; i++) {
+            first_num *= multi;
+        }
+
+        return first_num;
     }
 }
