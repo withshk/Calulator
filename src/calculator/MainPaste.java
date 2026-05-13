@@ -37,7 +37,6 @@ public class MainPaste {
             else if(input.equals("C")){
                 first_num = 0;
                 first = true;
-                continue;
             }
             else {
 
@@ -68,7 +67,7 @@ public class MainPaste {
                 else if (input.equals("^")) {
                     System.out.print(" 제곱 ");
 
-                    result = multimultiple(first_num, second_num);
+                    result = dual_multiple(first_num, second_num);
                 }
                 // 두번째 숫자 int double 결정
                 if(second_num == (int)second_num) System.out.print((int) second_num);
@@ -102,7 +101,7 @@ public class MainPaste {
         return first_num / second_num;
     }
 
-    public static double multimultiple(double first_num, double second_num){
+    public static double dual_multiple(double first_num, double second_num){
         double multi = first_num;
         for (int i = 0; i < second_num - 1; i++) {
             first_num *= multi;
